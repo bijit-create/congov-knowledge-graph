@@ -1,0 +1,9 @@
+{
+  "name": "congov-knowledge-graph",
+  "version": "0.1.0",
+  "description": "Builds and checks curriculum knowledge graphs (learning outcomes, skills, knowledge items and typed links) under the ConveGenius curriculum framework, as an Obsidian vault and an interactive graph page.",
+  "author": {
+    "name": "Bijit (ConveGenius Content Governance)"
+  },
+  "keywords": ["curriculum", "knowledge graph", "PAL", "skills", "knowledge items", "NCERT", "NCF"]
+}

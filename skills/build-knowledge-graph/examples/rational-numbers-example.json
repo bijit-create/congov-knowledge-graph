@@ -1,0 +1,3331 @@
+{
+ "meta": {
+  "title": "PAL Maths Grades 6-8 Knowledge Graph",
+  "subject": "Mathematics",
+  "profile": "maths",
+  "grades": [
+   6,
+   7,
+   8
+  ],
+  "source": {
+   "label": "ConveGenius SLOF Learning Outcome Master Sheet (copy), tabs Grade 6, Grade 7, Grade 8, column 'NCERT Learning Outcome (2017)'",
+   "url": "https://docs.google.com/spreadsheets/d/1IKc2PaaJkBT0jHFCO0lIQRgDY2qjz3O3cfSSWQr96Bk/edit"
+  },
+  "built_domains": [
+   "RN"
+  ],
+  "page_title": "Grades 6–8 Maths Knowledge Graph",
+  "gates": {
+   "Fact or term": "before teaching",
+   "Concept": "before teaching",
+   "Procedure": "before attainment",
+   "Principle": "before attainment"
+  },
+  "page_subtitle": "Mathematics, Grades 6–8 · NCERT (2017) outcomes from SLOF · skills and knowledge items authored by ConveGenius"
+ },
+ "domains": {
+  "RN": "Rational numbers",
+  "RP": "Ratio and proportion",
+  "AG": "Algebraic generalisation",
+  "GE": "Geometry",
+  "ME": "Mensuration",
+  "DA": "Data",
+  "NA": "Not assigned"
+ },
+ "outcomes": [
+  {
+   "id": "LO-G6-01",
+   "grade": 6,
+   "domain": "NA",
+   "text": "Solves problems involving large numbers by applying appropriate operations (addition, subtraction, multiplication and division)",
+   "code": "none",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.1",
+    "C-1.3"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-02",
+   "grade": 6,
+   "domain": "NA",
+   "text": "Recognises and appreciates (through patterns) the broad classification of numbers as even, odd, prime, co-prime, etc.",
+   "code": "none",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.3",
+    "C-1.4"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-03",
+   "grade": 6,
+   "domain": "NA",
+   "text": "Applies HCF or LCM in a particular situation",
+   "code": "none",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.3",
+    "C-1.4"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-04",
+   "grade": 6,
+   "domain": "RN",
+   "text": "Solves problem involving addition and subtraction of integers",
+   "code": "none",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.3",
+    "C-1.4"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-05",
+   "grade": 6,
+   "domain": "RN",
+   "text": "Uses fractions and decimals in different situations which involve money, length, temperature etc. For example, 7½ metres of cloth. Distance between two places is 112.5 km etc.",
+   "code": "none",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.2",
+    "C-1.3"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-06",
+   "grade": 6,
+   "domain": "RN",
+   "text": "Solves problems on daily life situations involving addition and subtraction of fractions / decimals",
+   "code": "none",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.2"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-07",
+   "grade": 6,
+   "domain": "AG",
+   "text": "Uses variable with different operations to generalise a given situation. E.g., perimeter of a rectangle with sides x units and 3 units is 2(x+3) units",
+   "code": "none",
+   "ncf_goal": [
+    "CG-4"
+   ],
+   "ncf_competency": [
+    "C-4.1",
+    "C-4.2"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-08",
+   "grade": 6,
+   "domain": "RP",
+   "text": "Compares quantities using ratios in different situations. E.g., the ratio of girls to boys in a particular class in 3:2",
+   "code": "none",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.2",
+    "C-1.3"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-09",
+   "grade": 6,
+   "domain": "RP",
+   "text": "Uses unitary method in solving various word problems. For example, if the cost of a dozen notebooks is given, she finds the cost of 7 notebooks by first finding the cost of 1 notebook",
+   "code": "none",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.1",
+    "C-1.3"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-10",
+   "grade": 6,
+   "domain": "GE",
+   "text": "Describes geometrical ideas like line, line segment, open and closed figures, angle, triangle, quadrilateral, circle, etc., with the help of examples in surroundings",
+   "code": "none",
+   "ncf_goal": [
+    "CG-2"
+   ],
+   "ncf_competency": [
+    "C-2.1",
+    "C-2.3"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-11",
+   "grade": 6,
+   "domain": "GE",
+   "text": "Demonstrates an understanding of angles by a) Identifying examples of angles in the surroundings b) Classifying angles according to their measure c) Estimating the measure of angles using 45°, 90°, and 180° as reference angles",
+   "code": "none",
+   "ncf_goal": [
+    "CG-2"
+   ],
+   "ncf_competency": [
+    "C-2.1",
+    "C-2.3"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-12",
+   "grade": 6,
+   "domain": "GE",
+   "text": "Demonstrates an understanding of line symmetry by a) Identifying symmetrical 2-dimensional (2-D) shapes which are symmetrical along one or more lines b) Creating symmetrical 2-d shapes",
+   "code": "none",
+   "ncf_goal": [
+    "CG-2"
+   ],
+   "ncf_competency": [
+    "C-2.4",
+    "C-2.5"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-13",
+   "grade": 6,
+   "domain": "GE",
+   "text": "Classifies triangles into different groups / types on the basis of their angles and sides. For example scalene, isosceles or equilateral on the basis of sides, etc.",
+   "code": "none",
+   "ncf_goal": [
+    "CG-2"
+   ],
+   "ncf_competency": [
+    "C-2.1",
+    "C-2.5"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-14",
+   "grade": 6,
+   "domain": "GE",
+   "text": "Classifies quadrilaterals into different groups /types on the basis of their sides / angles",
+   "code": "none",
+   "ncf_goal": [
+    "CG-2"
+   ],
+   "ncf_competency": [
+    "C-2.1",
+    "C-2.5"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-15",
+   "grade": 6,
+   "domain": "GE",
+   "text": "Identifies various (3-d) objects like sphere, cube, cuboid, cylinder, cone from the surroundings",
+   "code": "none",
+   "ncf_goal": [
+    "CG-2"
+   ],
+   "ncf_competency": [
+    "C-2.1",
+    "C-2.2"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-16",
+   "grade": 6,
+   "domain": "GE",
+   "text": "Describes and provides examples of edges, vertices and faces of 3-d objects",
+   "code": "none",
+   "ncf_goal": [
+    "CG-2"
+   ],
+   "ncf_competency": [
+    "C-2.1",
+    "C-2.2"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-17",
+   "grade": 6,
+   "domain": "ME",
+   "text": "Finds out the perimeter and area of rectangular objects in the surroundings like floor of the class room, surfaces of a chalk box etc.",
+   "code": "none",
+   "ncf_goal": [
+    "CG-3"
+   ],
+   "ncf_competency": [
+    "C-3.4",
+    "C-3.6"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-G6-18",
+   "grade": 6,
+   "domain": "DA",
+   "text": "Arranges given /collected information such as expenditure on different items in a family in the last six months, in the form of table, pictograph and bar graph and interprets them.",
+   "code": "none",
+   "ncf_goal": [
+    "CG-4"
+   ],
+   "ncf_competency": [
+    "C-4.1",
+    "C-4.2"
+   ],
+   "note": "SLOF gives no NCERT code for Grade 6, and maps Grade 6 to Preparatory-stage curricular goals although Grade 6 is in the Middle stage."
+  },
+  {
+   "id": "LO-M701",
+   "grade": 7,
+   "domain": "RN",
+   "text": "Multiplies /divides two integers",
+   "code": "M701",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M702",
+   "grade": 7,
+   "domain": "RN",
+   "text": "Interprets the division and multiplication of fractions. For example, interprets - as of. Also, is interpreted as how many make?",
+   "code": "M702",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.1"
+   ],
+   "note": "SLOF lost the fractions in the example clause. NCERT wording: interprets 2/3 × 3/4 as 2/3 of 3/4; 1/2 ÷ 1/4 is interpreted as how many 1/4 make 1/2."
+  },
+  {
+   "id": "LO-M703",
+   "grade": 7,
+   "domain": "RN",
+   "text": "Uses algorithms to multiply and divide fractions/decimals.",
+   "code": "M703",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M704",
+   "grade": 7,
+   "domain": "RN",
+   "text": "Solves problems related to daily life situations involving rational numbers",
+   "code": "M704",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M705",
+   "grade": 7,
+   "domain": "NA",
+   "text": "Uses exponential form of numbers to simplify problems involving multiplication and division of large numbers.",
+   "code": "M705",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M706",
+   "grade": 7,
+   "domain": "AG",
+   "text": "Represents daily life situations in the form of a simple equation and solves it",
+   "code": "M706",
+   "ncf_goal": [
+    "CG-2"
+   ],
+   "ncf_competency": [
+    "C-2.3"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M707",
+   "grade": 7,
+   "domain": "AG",
+   "text": "Adds /subtracts algebraic expressions",
+   "code": "M707",
+   "ncf_goal": [
+    "CG-2"
+   ],
+   "ncf_competency": [
+    "C-2.3"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M708",
+   "grade": 7,
+   "domain": "RP",
+   "text": "Distinguishes quantities that are in proportion. For example, tells that 15, 45, 40, 120 are in proportion as is the same as",
+   "code": "M708",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.4"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M709",
+   "grade": 7,
+   "domain": "RP",
+   "text": "Solves problems related to conversion of percentage to fraction and decimal and vice versa",
+   "code": "M709",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.5"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M710",
+   "grade": 7,
+   "domain": "RP",
+   "text": "Calculates profit /loss percent and rate percent in simple interest",
+   "code": "M710",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.5"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M711",
+   "grade": 7,
+   "domain": "GE",
+   "text": "Classifies pairs of angles based on their properties as linear, supplementary, complementary, adjacent and vertically opposite and finds value of the one when the other is given.",
+   "code": "M711",
+   "ncf_goal": [
+    "CG-3"
+   ],
+   "ncf_competency": [
+    "C-3.2"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M712",
+   "grade": 7,
+   "domain": "GE",
+   "text": "Verifies the properties of various pairs of angles formed when a transversal cuts two lines",
+   "code": "M712",
+   "ncf_goal": [
+    "CG-3"
+   ],
+   "ncf_competency": [
+    "C-3.2"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M713",
+   "grade": 7,
+   "domain": "GE",
+   "text": "Finds unknown angle of a triangle when its two angles are known",
+   "code": "M713",
+   "ncf_goal": [
+    "CG-3"
+   ],
+   "ncf_competency": [
+    "C-3.2"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M714",
+   "grade": 7,
+   "domain": "GE",
+   "text": "Explains congruency of triangles on the basis of the information given about them like (SSS, SAS, ASA, RHS)",
+   "code": "M714",
+   "ncf_goal": [
+    "CG-3"
+   ],
+   "ncf_competency": [
+    "C-3.5"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M715",
+   "grade": 7,
+   "domain": "GE",
+   "text": "Using ruler and a pair of compasses constructs, a line parallel to a given line from a point outside it and triangles",
+   "code": "M715",
+   "ncf_goal": [
+    "CG-3"
+   ],
+   "ncf_competency": [
+    "C-3.4"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M716",
+   "grade": 7,
+   "domain": "ME",
+   "text": "Finds out approximate area of closed shapes by using unit square grid / graph sheet",
+   "code": "M716",
+   "ncf_goal": [
+    "CG-4"
+   ],
+   "ncf_competency": [
+    "C-4.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M717",
+   "grade": 7,
+   "domain": "ME",
+   "text": "Calculates areas of the regions enclosed in a rectangle and a square",
+   "code": "M717",
+   "ncf_goal": [
+    "CG-4"
+   ],
+   "ncf_competency": [
+    "C-4.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M718",
+   "grade": 7,
+   "domain": "DA",
+   "text": "Finds various representative values for simple data from her /his daily life contexts like mean, median and mode",
+   "code": "M718",
+   "ncf_goal": [
+    "CG-5"
+   ],
+   "ncf_competency": [
+    "C-5.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M719",
+   "grade": 7,
+   "domain": "DA",
+   "text": "Recognises variability in real life situation such as, variations in the height of students in her class and uncertainty in happening of events like throwing a coin",
+   "code": "M719",
+   "ncf_goal": [
+    "CG-8"
+   ],
+   "ncf_competency": [
+    "C-8.2"
+   ],
+   "note": "SLOF maps this to Middle-stage CG-8, which is about the history of mathematics, not chance or variability."
+  },
+  {
+   "id": "LO-M720",
+   "grade": 7,
+   "domain": "DA",
+   "text": "Interprets data using bar graph such as consumption of electricity is more in winters than summer, runs scored by a team in first 10 overs etc.",
+   "code": "M720",
+   "ncf_goal": [
+    "CG-5"
+   ],
+   "ncf_competency": [
+    "C-5.2"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M801",
+   "grade": 8,
+   "domain": "RN",
+   "text": "Generalises properties of addition, subtraction, multiplication and division of rational numbers through patterns",
+   "code": "M801",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M802",
+   "grade": 8,
+   "domain": "RN",
+   "text": "Finds out as many rational numbers as possible between two given rational numbers.",
+   "code": "M802",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.4"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M803",
+   "grade": 8,
+   "domain": "NA",
+   "text": "Proves divisibility rules of 2, 3,4, 5, 6, 9 and 11",
+   "code": "M803",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.2"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M804",
+   "grade": 8,
+   "domain": "NA",
+   "text": "Finds squares, cubes and square roots and cube roots of numbers using different methods.",
+   "code": "M804",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M805",
+   "grade": 8,
+   "domain": "NA",
+   "text": "Solves problems with integral exponents",
+   "code": "M805",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M806",
+   "grade": 8,
+   "domain": "AG",
+   "text": "Solves puzzles and daily life problems using variables.",
+   "code": "M806",
+   "ncf_goal": [
+    "CG-7"
+   ],
+   "ncf_competency": [
+    "C-7.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M807",
+   "grade": 8,
+   "domain": "AG",
+   "text": "Multiplies algebraic expressions. E.g. Expands (2x-5) (3x+7).",
+   "code": "M807",
+   "ncf_goal": [
+    "CG-2"
+   ],
+   "ncf_competency": [
+    "C-2.3"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M808",
+   "grade": 8,
+   "domain": "AG",
+   "text": "Uses various algebraic identities in solving problems of daily life",
+   "code": "M808",
+   "ncf_goal": [
+    "CG-2"
+   ],
+   "ncf_competency": [
+    "C-2.4"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M809",
+   "grade": 8,
+   "domain": "RP",
+   "text": "Applies the concept of percent in profit and loss situation in finding discount, vat and compound interest. E.g., calculates discount per cent when marked price and actual discount are given or finds profit per cent when cost price and profit in a transaction are given.",
+   "code": "M809",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.5"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M810",
+   "grade": 8,
+   "domain": "RP",
+   "text": "Solves problems based on direct and inverse proportions",
+   "code": "M810",
+   "ncf_goal": [
+    "CG-1"
+   ],
+   "ncf_competency": [
+    "C-1.4"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M811",
+   "grade": 8,
+   "domain": "GE",
+   "text": "Solves problems related to angles of a quadrilateral using angle sum property",
+   "code": "M811",
+   "ncf_goal": [
+    "CG-3"
+   ],
+   "ncf_competency": [
+    "C-3.2"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M812",
+   "grade": 8,
+   "domain": "GE",
+   "text": "Verifies properties of parallelograms and establishes the relationship between them through reasoning.",
+   "code": "M812",
+   "ncf_goal": [
+    "CG-3"
+   ],
+   "ncf_competency": [
+    "C-3.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M813",
+   "grade": 8,
+   "domain": "GE",
+   "text": "Represents 3D shapes on a plane surface such as sheet of paper, black board etc.",
+   "code": "M813",
+   "ncf_goal": [
+    "CG-3"
+   ],
+   "ncf_competency": [
+    "C-3.3"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M814",
+   "grade": 8,
+   "domain": "GE",
+   "text": "Verifies Euler’s relation through pattern",
+   "code": "M814",
+   "ncf_goal": [
+    "CG-6"
+   ],
+   "ncf_competency": [
+    "C-6.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M815",
+   "grade": 8,
+   "domain": "GE",
+   "text": "Constructs different quadrilaterals using compasses and straight edge.",
+   "code": "M815",
+   "ncf_goal": [
+    "CG-3"
+   ],
+   "ncf_competency": [
+    "C-3.4"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M816",
+   "grade": 8,
+   "domain": "ME",
+   "text": "Estimates the area of shapes like trapezium and other polygons by using square grid / graph sheet and verifies using formulas.",
+   "code": "M816",
+   "ncf_goal": [
+    "CG-4"
+   ],
+   "ncf_competency": [
+    "C-4.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M817",
+   "grade": 8,
+   "domain": "ME",
+   "text": "Finds the area of a polygon.",
+   "code": "M817",
+   "ncf_goal": [
+    "CG-4"
+   ],
+   "ncf_competency": [
+    "C-4.1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M818",
+   "grade": 8,
+   "domain": "ME",
+   "text": "Finds surface area and volume of cuboidal and cylindrical object.",
+   "code": "M818",
+   "ncf_goal": [
+    "#VALUE!"
+   ],
+   "ncf_competency": [
+    "Ident"
+   ],
+   "note": "In SLOF the curricular goal cell shows #VALUE! and the competency cell is incomplete."
+  },
+  {
+   "id": "LO-M819",
+   "grade": 8,
+   "domain": "DA",
+   "text": "Draws and interprets bar charts and pie charts",
+   "code": "M819",
+   "ncf_goal": [
+    "CG-5"
+   ],
+   "ncf_competency": [
+    "C-5.2"
+   ],
+   "note": ""
+  },
+  {
+   "id": "LO-M820",
+   "grade": 8,
+   "domain": "DA",
+   "text": "Makes hypotheses on chances of future events on the basis of its earlier occurrences or available data like, after repeated throws of dice and coins",
+   "code": "M820",
+   "ncf_goal": [
+    "CG-8"
+   ],
+   "ncf_competency": [
+    "C-8.2"
+   ],
+   "note": "SLOF maps this to Middle-stage CG-8, which is about the history of mathematics, not chance or data."
+  }
+ ],
+ "skills": [
+  {
+   "id": "SK-RN-01",
+   "outcome": "LO-G6-04",
+   "statement": "Adds two integers from -100 to 100, at least one of them negative.",
+   "action": "adds",
+   "content": "two integers, at least one negative",
+   "conditions": "integers from -100 to 100; written symbols; numeric answer",
+   "role": "step",
+   "example": "(-37) + 18 = ?",
+   "separation": {
+    "neighbour": "SK-RN-02",
+    "learner": "A learner adds (-7) + 3 correctly but gives 7 - (-3) = 4, treating subtraction of a negative as subtraction."
+   },
+   "stopping": "Adding with like and unlike signs uses one rule (KI-RN-65); splitting by sign would give parts with the same task type.",
+   "requires": [
+    {
+     "ki": "KI-RN-01",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-45",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-65",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-04",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-02",
+   "outcome": "LO-G6-04",
+   "statement": "Subtracts an integer from an integer, both from -100 to 100, including subtracting a negative.",
+   "action": "subtracts",
+   "content": "one integer from another, including a negative subtrahend",
+   "conditions": "integers from -100 to 100; written symbols; numeric answer",
+   "role": "step",
+   "example": "12 - (-9) = ?",
+   "separation": {
+    "neighbour": "SK-RN-01",
+    "learner": "A learner adds (-37) + 18 correctly but gives 12 - (-9) = 3, treating subtracting a negative as subtracting."
+   },
+   "stopping": "Subtracting a positive and subtracting a negative both use KI-RN-46; no separate task type.",
+   "requires": [
+    {
+     "ki": "KI-RN-46",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-01",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-04",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-03",
+   "outcome": "LO-G6-04",
+   "statement": "Writes the integer that represents a quantity described in a daily-life situation, given the zero of that situation.",
+   "action": "writes",
+   "content": "the integer for a directed quantity",
+   "conditions": "situation in words (temperature, height above or below sea level, gain or loss, floors above or below ground); zero stated",
+   "role": "step",
+   "example": "A diver is 15 m below sea level. Write this as an integer.",
+   "separation": {
+    "neighbour": "SK-RN-01",
+    "learner": "A learner calculates (-15) + 6 correctly but writes 15 for '15 m below sea level'."
+   },
+   "stopping": "Writing the integer is one act of interpreting a direction from a stated zero.",
+   "requires": [
+    {
+     "ki": "KI-RN-44",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-04",
+     "always": true
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-04",
+   "outcome": "LO-G6-04",
+   "statement": "Solves a one-step problem from a daily-life situation that requires adding or subtracting two integers.",
+   "action": "solves",
+   "content": "a one-step addition or subtraction problem with integers",
+   "conditions": "situation in words; integers from -100 to 100; answer stated with its meaning in the situation",
+   "role": "outcome task",
+   "example": "At 6 am the temperature was -4 °C. By noon it rose 11 °C. What was the temperature at noon?",
+   "separation": {
+    "neighbour": "SK-RN-01",
+    "learner": "A learner adds integers given as symbols but cannot decide which operation a temperature-rise situation needs."
+   },
+   "stopping": "One step only; two-step problems would be a wider skill (extends).",
+   "requires": [
+    {
+     "ki": "KI-RN-53",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-44",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-05",
+   "outcome": "LO-G6-05",
+   "statement": "Writes a quantity described in a situation as a fraction or a mixed number with its unit.",
+   "action": "writes",
+   "content": "a quantity as a fraction or mixed number",
+   "conditions": "situation in words (cloth, rope, land, time); denominators up to 12; answer with unit",
+   "role": "outcome task",
+   "example": "Seven and a half metres of cloth: write this length using a mixed number.",
+   "separation": {
+    "neighbour": "SK-RN-06",
+    "learner": "A learner writes 7½ m for seven and a half metres but cannot write 3 m 45 cm as 3.45 m."
+   },
+   "stopping": "Writing a single quantity cannot be split into smaller practised parts.",
+   "requires": [
+    {
+     "ki": "KI-RN-07",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-11",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-06",
+   "outcome": "LO-G6-05",
+   "statement": "Writes an amount given in two units of money, length or mass as a decimal in the larger unit.",
+   "action": "writes",
+   "content": "a two-unit amount as a decimal of the larger unit",
+   "conditions": "rupees and paise, metres and centimetres, kilometres and metres, kilograms and grams; up to three decimal places",
+   "role": "outcome task",
+   "example": "Write 3 m 45 cm in metres. Write ₹12 and 5 paise in rupees.",
+   "separation": {
+    "neighbour": "SK-RN-07",
+    "learner": "A learner writes 45/100 as 0.45 but writes ₹12 and 5 paise as ₹12.5."
+   },
+   "stopping": "Each unit pair uses the same procedure (KI-RN-70); splitting by unit gives no new task type.",
+   "requires": [
+    {
+     "ki": "KI-RN-66",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-67",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-68",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-69",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-70",
+     "basis": "instructional route"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-18",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-07",
+   "outcome": "LO-G6-05",
+   "statement": "Converts between a fraction with denominator 10, 100 or 1000 and a decimal.",
+   "action": "converts",
+   "content": "a decimal fraction to a decimal, or a decimal to a decimal fraction",
+   "conditions": "denominators 10, 100, 1000; up to three decimal places; written symbols",
+   "role": "step",
+   "example": "Write 7/100 as a decimal. Write 0.125 as a fraction.",
+   "separation": {
+    "neighbour": "SK-RN-06",
+    "learner": "A learner converts 45/100 to 0.45 but cannot express 345 cm in metres."
+   },
+   "stopping": "Both directions use the same place-value relation (KI-RN-21); separation between directions is not expected.",
+   "requires": [
+    {
+     "ki": "KI-RN-20",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-21",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-06",
+     "always": true
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-08",
+   "outcome": "LO-G6-05",
+   "statement": "Compares two quantities of the same unit given as fractions, stating which is greater.",
+   "action": "compares",
+   "content": "two fractional quantities",
+   "conditions": "same unit; proper fractions or mixed numbers with denominators up to 12; answer in words or with <, > or =",
+   "role": "outcome task",
+   "example": "Which is longer: 3/4 m of ribbon or 2/3 m of ribbon?",
+   "separation": {
+    "neighbour": "SK-RN-09",
+    "learner": "A learner compares 0.5 m and 0.45 m correctly but cannot compare 3/4 m and 2/3 m."
+   },
+   "stopping": "Like and unlike denominators share one procedure (KI-RN-16 reduces to KI-RN-15).",
+   "requires": [
+    {
+     "ki": "KI-RN-15",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-16",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-06",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-09",
+   "outcome": "LO-G6-05",
+   "statement": "Compares two quantities of the same unit given as decimals, stating which is greater.",
+   "action": "compares",
+   "content": "two decimal quantities",
+   "conditions": "same unit; up to three decimal places, numbers of places may differ; answer in words or with <, > or =",
+   "role": "outcome task",
+   "example": "Which is heavier: 0.5 kg or 0.45 kg?",
+   "separation": {
+    "neighbour": "SK-RN-08",
+    "learner": "A learner compares 3/4 m and 2/3 m correctly but says 0.45 kg is heavier than 0.5 kg because 45 is greater than 5."
+   },
+   "stopping": "A single comparison procedure (KI-RN-22).",
+   "requires": [
+    {
+     "ki": "KI-RN-22",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-23",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-06",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-10",
+   "outcome": "LO-G6-05",
+   "statement": "States as a decimal the reading on a measuring scale whose units are divided into ten equal parts.",
+   "action": "states",
+   "content": "a scale reading as a decimal",
+   "conditions": "thermometer or ruler; units divided into tenths; reading between whole numbers",
+   "role": "outcome task",
+   "example": "The thermometer reads three small marks above 37. Write the temperature.",
+   "separation": {
+    "neighbour": "SK-RN-07",
+    "learner": "A learner converts 3/10 to 0.3 but reads 37 and three marks as 37.03."
+   },
+   "stopping": "One reading act; no separately practised parts.",
+   "requires": [
+    {
+     "ki": "KI-RN-71",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-20",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-11",
+   "outcome": "LO-G6-06",
+   "statement": "Converts between a mixed number and an improper fraction.",
+   "action": "converts",
+   "content": "a mixed number to an improper fraction, or the reverse",
+   "conditions": "denominators up to 12; written symbols",
+   "role": "step",
+   "example": "Write 3 2/5 as an improper fraction. Write 17/4 as a mixed number.",
+   "separation": {
+    "neighbour": "SK-RN-15",
+    "learner": "A learner converts 3 2/5 to 17/5 but cannot subtract 1 3/4 from 3 1/4."
+   },
+   "stopping": "The two directions use paired procedures that are practised together.",
+   "requires": [
+    {
+     "ki": "KI-RN-11",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-51",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-52",
+     "basis": "instructional route"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-15",
+     "always": false
+    },
+    {
+     "skill": "SK-RN-25",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-12",
+   "outcome": "LO-G6-06",
+   "statement": "Writes a fraction equivalent to a given fraction with a stated denominator.",
+   "action": "writes",
+   "content": "an equivalent fraction",
+   "conditions": "stated denominator a multiple of the given one, up to 60; written symbols",
+   "role": "step",
+   "example": "3/4 = ?/20",
+   "separation": {
+    "neighbour": "SK-RN-14",
+    "learner": "A learner writes 3/4 = 15/20 but adds 3/4 + 1/6 as 4/10."
+   },
+   "stopping": "One scaling act.",
+   "requires": [
+    {
+     "ki": "KI-RN-13",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-12",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-14",
+     "always": true
+    },
+    {
+     "skill": "SK-RN-08",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-13",
+   "outcome": "LO-G6-06",
+   "statement": "Adds or subtracts two fractions with the same denominator.",
+   "action": "adds or subtracts",
+   "content": "two like fractions",
+   "conditions": "proper fractions; denominators up to 12; answer as a fraction or mixed number",
+   "role": "step",
+   "example": "5/8 + 7/8 = ?   7/9 - 2/9 = ?",
+   "separation": {
+    "neighbour": "SK-RN-14",
+    "learner": "A learner adds 2/7 + 3/7 = 5/7 but adds 1/2 + 1/3 as 2/5."
+   },
+   "stopping": "Adding and subtracting like fractions use one procedure (KI-RN-17); separation is not expected and is open to learner evidence.",
+   "requires": [
+    {
+     "ki": "KI-RN-17",
+     "basis": "instructional route"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-17",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-14",
+   "outcome": "LO-G6-06",
+   "statement": "Adds or subtracts two fractions with different denominators.",
+   "action": "adds or subtracts",
+   "content": "two unlike fractions",
+   "conditions": "proper fractions; denominators up to 12; common denominator up to 60; answer as a fraction or mixed number",
+   "role": "step",
+   "example": "3/4 + 1/6 = ?   5/6 - 2/9 = ?",
+   "separation": {
+    "neighbour": "SK-RN-13",
+    "learner": "A learner adds 5/8 + 7/8 correctly but adds 3/4 + 1/6 as 4/10 by adding numerators and denominators."
+   },
+   "stopping": "One procedure (KI-RN-18) for both operations.",
+   "requires": [
+    {
+     "ki": "KI-RN-18",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-19",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-17",
+     "always": false
+    },
+    {
+     "skill": "SK-RN-34",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-15",
+   "outcome": "LO-G6-06",
+   "statement": "Adds or subtracts two mixed numbers, renaming a whole where needed.",
+   "action": "adds or subtracts",
+   "content": "two mixed numbers",
+   "conditions": "denominators up to 12; includes subtraction that needs renaming one whole",
+   "role": "step",
+   "example": "3 1/4 - 1 3/4 = ?",
+   "separation": {
+    "neighbour": "SK-RN-14",
+    "learner": "A learner adds 1/4 + 2/3 but gives 3 1/4 - 1 3/4 = 2 2/4 by subtracting the smaller fraction from the larger."
+   },
+   "stopping": "Renaming cannot be practised without the subtraction it serves.",
+   "requires": [
+    {
+     "ki": "KI-RN-72",
+     "basis": "instructional route"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-17",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-16",
+   "outcome": "LO-G6-06",
+   "statement": "Adds or subtracts two decimals with up to three decimal places.",
+   "action": "adds or subtracts",
+   "content": "two decimals",
+   "conditions": "up to three decimal places; numbers of places may differ; written symbols",
+   "role": "step",
+   "example": "12.5 - 3.75 = ?",
+   "separation": {
+    "neighbour": "SK-RN-13",
+    "learner": "A learner adds 0.4 + 0.25 as 0.29, aligning digits from the right, but adds fractions correctly."
+   },
+   "stopping": "One procedure (KI-RN-24).",
+   "requires": [
+    {
+     "ki": "KI-RN-24",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-23",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-18",
+     "always": true
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-17",
+   "outcome": "LO-G6-06",
+   "statement": "Solves a one- or two-step problem from a daily-life situation that requires adding or subtracting fractions.",
+   "action": "solves",
+   "content": "an addition or subtraction problem with fractions",
+   "conditions": "situation in words; fractions or mixed numbers with denominators up to 12; one or two steps",
+   "role": "outcome task",
+   "example": "Rani bought 2 1/2 m of cloth and used 1 3/4 m. How much is left?",
+   "separation": {
+    "neighbour": "SK-RN-18",
+    "learner": "A learner solves the cloth problem with fractions but not the same problem with 2.5 m and 1.75 m."
+   },
+   "stopping": "Problem solving with one form of number; splitting by number of steps gives the same task type.",
+   "requires": [
+    {
+     "ki": "KI-RN-53",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-18",
+   "outcome": "LO-G6-06",
+   "statement": "Solves a one- or two-step problem from a daily-life situation that requires adding or subtracting decimals.",
+   "action": "solves",
+   "content": "an addition or subtraction problem with decimals",
+   "conditions": "situation in words about money, length or mass; up to three decimal places; one or two steps",
+   "role": "outcome task",
+   "example": "A bag weighs 1.25 kg and a box weighs 0.8 kg. How much heavier is the bag?",
+   "separation": {
+    "neighbour": "SK-RN-17",
+    "learner": "A learner solves the cloth problem given as 2 1/2 m and 1 3/4 m but gives 2.5 - 1.75 = 1.35 for the same problem in decimals."
+   },
+   "stopping": "As SK-RN-17.",
+   "requires": [
+    {
+     "ki": "KI-RN-53",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-19",
+   "outcome": "LO-M701",
+   "statement": "Multiplies two integers, at least one of them negative.",
+   "action": "multiplies",
+   "content": "two integers, at least one negative",
+   "conditions": "one factor from -20 to 20, the other from -12 to 12; written symbols",
+   "role": "outcome task",
+   "example": "(-14) × 6 = ?   (-9) × (-8) = ?",
+   "separation": {
+    "neighbour": "SK-RN-20",
+    "learner": "A learner gives (-9) × (-8) = 72 but (-72) ÷ (-8) = -9."
+   },
+   "stopping": "The sign rule and the multiplication of sizes are practised together in every task.",
+   "requires": [
+    {
+     "ki": "KI-RN-25",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-26",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-30",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-20",
+   "outcome": "LO-M701",
+   "statement": "Divides an integer by a non-zero integer that divides it exactly.",
+   "action": "divides",
+   "content": "an integer by a non-zero integer",
+   "conditions": "dividend from -240 to 240, divisor from -12 to 12; exact division; written symbols",
+   "role": "outcome task",
+   "example": "(-72) ÷ (-8) = ?   45 ÷ (-9) = ?",
+   "separation": {
+    "neighbour": "SK-RN-19",
+    "learner": "A learner gives (-9) × (-8) = 72 but (-72) ÷ (-8) = -9, applying the sign rule only to products."
+   },
+   "stopping": "As SK-RN-19.",
+   "requires": [
+    {
+     "ki": "KI-RN-28",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-27",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-29",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-30",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-21",
+   "outcome": "LO-M702",
+   "statement": "Explains the product of two fractions as a fraction of a fraction.",
+   "action": "explains",
+   "content": "a/b × c/d as a/b of c/d",
+   "conditions": "proper fractions with denominators up to 10; response in words or a drawing of the learner's choice",
+   "role": "outcome task",
+   "example": "What does 2/3 × 3/4 mean? Show or say it as 'of'.",
+   "separation": {
+    "neighbour": "SK-RN-25",
+    "learner": "A learner computes 2/3 × 3/4 = 1/2 but cannot say what the product means."
+   },
+   "stopping": "One interpretation; no smaller practised parts.",
+   "requires": [
+    {
+     "ki": "KI-RN-73",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-07",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-22",
+   "outcome": "LO-M702",
+   "statement": "Finds a given fraction of a given quantity.",
+   "action": "finds",
+   "content": "a fraction of a quantity",
+   "conditions": "quantity a whole number or fraction with a unit; fraction with denominator up to 12",
+   "role": "outcome task",
+   "example": "Find 3/4 of 20 kg.",
+   "separation": {
+    "neighbour": "SK-RN-21",
+    "learner": "A learner finds 3/4 of 20 kg = 15 kg but cannot explain 2/3 × 3/4 as 'of'."
+   },
+   "stopping": "One act of applying 'of' as multiplication.",
+   "requires": [
+    {
+     "ki": "KI-RN-32",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-31",
+     "basis": "instructional route"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-23",
+   "outcome": "LO-M702",
+   "statement": "Explains the quotient of two fractions as how many of the divisor make the dividend.",
+   "action": "explains",
+   "content": "a/b ÷ c/d as how many c/d make a/b",
+   "conditions": "proper fractions with denominators up to 12 where the quotient is a whole number or a half; response in words or a drawing",
+   "role": "outcome task",
+   "example": "What does 1/2 ÷ 1/4 mean? How many 1/4 make 1/2?",
+   "separation": {
+    "neighbour": "SK-RN-27",
+    "learner": "A learner computes 1/2 ÷ 1/4 = 2 by the reciprocal but cannot say what the 2 means."
+   },
+   "stopping": "One interpretation.",
+   "requires": [
+    {
+     "ki": "KI-RN-64",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-24",
+   "outcome": "LO-M702",
+   "statement": "Predicts, without calculating, whether multiplying or dividing a positive number by a given fraction gives a result greater or less than that number.",
+   "action": "predicts",
+   "content": "the size of a product or quotient relative to the starting number",
+   "conditions": "positive starting number; fraction less than or greater than 1; response greater or less",
+   "role": "outcome task",
+   "example": "Without calculating: is 12 × 3/4 more or less than 12? Is 12 ÷ 3/4 more or less than 12?",
+   "separation": {
+    "neighbour": "SK-RN-21",
+    "learner": "A learner explains 2/3 × 3/4 as '2/3 of 3/4' but predicts that multiplying always gives a larger result."
+   },
+   "stopping": "Multiplying and dividing are judged by paired principles in one task.",
+   "requires": [
+    {
+     "ki": "KI-RN-35",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-36",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-25",
+   "outcome": "LO-M703",
+   "statement": "Multiplies two fractions, or a fraction and a whole number, using the algorithm.",
+   "action": "multiplies",
+   "content": "two fractions or a fraction and a whole number",
+   "conditions": "proper, improper or mixed numbers; denominators up to 12; answer in any equivalent form",
+   "role": "outcome task",
+   "example": "2 1/3 × 3/5 = ?",
+   "separation": {
+    "neighbour": "SK-RN-27",
+    "learner": "A learner multiplies 2/3 × 3/5 correctly but divides 2/3 ÷ 3/5 as 2/5 by dividing across."
+   },
+   "stopping": "Fraction × whole number is the same algorithm with n/1 (KI-RN-48).",
+   "requires": [
+    {
+     "ki": "KI-RN-31",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-48",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-26",
+   "outcome": "LO-M703",
+   "statement": "Writes the reciprocal of a given non-zero fraction or whole number.",
+   "action": "writes",
+   "content": "a reciprocal",
+   "conditions": "proper, improper or mixed numbers, or whole numbers; written symbols",
+   "role": "step",
+   "example": "Write the reciprocal of 2 1/3.",
+   "separation": {
+    "neighbour": "SK-RN-27",
+    "learner": "A learner writes 3/7 as the reciprocal of 7/3 but cannot divide 4 ÷ 2/3."
+   },
+   "stopping": "One act.",
+   "requires": [
+    {
+     "ki": "KI-RN-34",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-27",
+     "always": true
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-27",
+   "outcome": "LO-M703",
+   "statement": "Divides a fraction or whole number by a non-zero fraction using the algorithm.",
+   "action": "divides",
+   "content": "a fraction or whole number by a fraction",
+   "conditions": "proper, improper or mixed numbers; denominators up to 12",
+   "role": "outcome task",
+   "example": "4 ÷ 2/3 = ?   3/4 ÷ 1 1/2 = ?",
+   "separation": {
+    "neighbour": "SK-RN-25",
+    "learner": "A learner multiplies 2/3 × 3/5 correctly but gives 4 ÷ 2/3 = 8/3 by multiplying instead of using the reciprocal."
+   },
+   "stopping": "One algorithm (KI-RN-33).",
+   "requires": [
+    {
+     "ki": "KI-RN-33",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-34",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-28",
+   "outcome": "LO-M703",
+   "statement": "Multiplies or divides a decimal by 10, 100 or 1000.",
+   "action": "multiplies or divides",
+   "content": "a decimal by a power of ten",
+   "conditions": "up to three decimal places; written symbols",
+   "role": "step",
+   "example": "3.07 × 100 = ?   45.6 ÷ 1000 = ?",
+   "separation": {
+    "neighbour": "SK-RN-29",
+    "learner": "A learner gives 3.07 × 100 = 307 but cannot multiply 3.07 × 1.2."
+   },
+   "stopping": "Both directions follow one place-value principle (KI-RN-38).",
+   "requires": [
+    {
+     "ki": "KI-RN-38",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-31",
+     "always": true
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-29",
+   "outcome": "LO-M703",
+   "statement": "Multiplies two decimals using the algorithm.",
+   "action": "multiplies",
+   "content": "two decimals, or a decimal and a whole number",
+   "conditions": "each factor up to two decimal places and up to three significant digits",
+   "role": "outcome task",
+   "example": "2.4 × 1.25 = ?",
+   "separation": {
+    "neighbour": "SK-RN-30",
+    "learner": "A learner multiplies 2.4 × 1.25 = 3 but divides 7.5 ÷ 3 as 0.25."
+   },
+   "stopping": "One algorithm (KI-RN-37).",
+   "requires": [
+    {
+     "ki": "KI-RN-37",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-30",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-30",
+   "outcome": "LO-M703",
+   "statement": "Divides a decimal by a whole number using the algorithm.",
+   "action": "divides",
+   "content": "a decimal by a whole number",
+   "conditions": "divisor up to 12; quotient ends within three decimal places",
+   "role": "outcome task",
+   "example": "7.5 ÷ 3 = ?",
+   "separation": {
+    "neighbour": "SK-RN-31",
+    "learner": "A learner gives 7.5 ÷ 3 = 2.5 but cannot divide 7.5 ÷ 0.3."
+   },
+   "stopping": "One algorithm (KI-RN-40).",
+   "requires": [
+    {
+     "ki": "KI-RN-40",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-30",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-31",
+     "always": true
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-31",
+   "outcome": "LO-M703",
+   "statement": "Divides a decimal by a decimal using the algorithm.",
+   "action": "divides",
+   "content": "a decimal by a decimal",
+   "conditions": "divisor up to two decimal places; quotient ends within three decimal places",
+   "role": "outcome task",
+   "example": "7.5 ÷ 0.3 = ?",
+   "separation": {
+    "neighbour": "SK-RN-30",
+    "learner": "A learner gives 7.5 ÷ 3 = 2.5 correctly but also gives 7.5 ÷ 0.3 = 2.5, without scaling the divisor."
+   },
+   "stopping": "Scaling the divisor cannot be practised apart from the division it serves.",
+   "requires": [
+    {
+     "ki": "KI-RN-39",
+     "basis": "instructional route"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-32",
+   "outcome": "LO-M704",
+   "statement": "Writes the rational number that represents a quantity described in a daily-life situation.",
+   "action": "writes",
+   "content": "a signed fraction or decimal for a directed quantity",
+   "conditions": "situation in words (temperature, depth, gain or loss, money owed); zero stated",
+   "role": "step",
+   "example": "A loss of ₹2.75 per kg: write this as a rational number.",
+   "separation": {
+    "neighbour": "SK-RN-34",
+    "learner": "A learner adds -2.75 + 4.5 correctly but writes a loss of ₹2.75 as 2.75."
+   },
+   "stopping": "One act of interpreting a direction.",
+   "requires": [
+    {
+     "ki": "KI-RN-44",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-41",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-37",
+     "always": true
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-33",
+   "outcome": "LO-M704",
+   "statement": "Compares two rational numbers, stating which is greater.",
+   "action": "compares",
+   "content": "two rational numbers",
+   "conditions": "fractions with denominators up to 12 or decimals up to two places; signs may differ; response in words or with <, > or =",
+   "role": "step",
+   "example": "Which is colder: -3/4 °C or -2/3 °C?",
+   "separation": {
+    "neighbour": "SK-RN-34",
+    "learner": "A learner adds -3/4 + 2/3 correctly but says -3/4 is greater than -2/3."
+   },
+   "stopping": "One comparison act.",
+   "requires": [
+    {
+     "ki": "KI-RN-04",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-16",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-42",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-37",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-34",
+   "outcome": "LO-M704",
+   "statement": "Adds or subtracts two rational numbers.",
+   "action": "adds or subtracts",
+   "content": "two rational numbers, at least one negative",
+   "conditions": "fractions with denominators up to 12 or decimals up to two places",
+   "role": "step",
+   "example": "(-3/4) + 2/3 = ?   -1.5 - (-2.25) = ?",
+   "separation": {
+    "neighbour": "SK-RN-35",
+    "learner": "A learner multiplies (-3/4) × 2/3 correctly but adds (-3/4) + 2/3 as -1/7."
+   },
+   "stopping": "Adding and subtracting share one rule once subtraction is read as adding the inverse (KI-RN-46).",
+   "requires": [
+    {
+     "ki": "KI-RN-18",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-45",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-46",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-42",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-37",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-35",
+   "outcome": "LO-M704",
+   "statement": "Multiplies two rational numbers.",
+   "action": "multiplies",
+   "content": "two rational numbers, at least one negative",
+   "conditions": "fractions with denominators up to 12 or decimals up to two places",
+   "role": "step",
+   "example": "(-3/4) × 2/3 = ?",
+   "separation": {
+    "neighbour": "SK-RN-36",
+    "learner": "A learner multiplies (-3/4) × 2/3 but divides (-3/4) ÷ 2/3 as -1/2."
+   },
+   "stopping": "Sign rule and fraction algorithm are practised together.",
+   "requires": [
+    {
+     "ki": "KI-RN-74",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-31",
+     "basis": "instructional route"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-37",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-36",
+   "outcome": "LO-M704",
+   "statement": "Divides a rational number by a non-zero rational number.",
+   "action": "divides",
+   "content": "a rational number by a non-zero rational number",
+   "conditions": "fractions with denominators up to 12 or decimals up to two places; at least one negative",
+   "role": "step",
+   "example": "(-3/4) ÷ 2/3 = ?",
+   "separation": {
+    "neighbour": "SK-RN-35",
+    "learner": "A learner gives (-3/4) × 2/3 = -1/2 correctly but also gives (-3/4) ÷ 2/3 = -1/2, multiplying instead of dividing."
+   },
+   "stopping": "As SK-RN-35.",
+   "requires": [
+    {
+     "ki": "KI-RN-74",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-33",
+     "basis": "instructional route"
+    }
+   ],
+   "part_of": [
+    {
+     "skill": "SK-RN-37",
+     "always": false
+    }
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-37",
+   "outcome": "LO-M704",
+   "statement": "Solves a one- or two-step problem from a daily-life situation involving rational numbers.",
+   "action": "solves",
+   "content": "a problem with rational numbers",
+   "conditions": "situation in words; signed fractions or decimals; one or two operations; answer stated with its meaning",
+   "role": "outcome task",
+   "example": "The temperature was -2.5 °C at night and fell by 1.75 °C every hour for 2 hours. What was it then?",
+   "separation": {
+    "neighbour": "SK-RN-34",
+    "learner": "A learner computes with rational numbers given as symbols but cannot decide which operations a temperature situation needs."
+   },
+   "stopping": "Splitting by number of steps gives the same task type.",
+   "requires": [
+    {
+     "ki": "KI-RN-53",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-76",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-44",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-38",
+   "outcome": "LO-M801",
+   "statement": "States in words or with letters the general property shown by a set of worked examples with rational numbers.",
+   "action": "states",
+   "content": "a general property from examples",
+   "conditions": "three to five worked examples given; properties: closure, commutativity, associativity, identity, inverse, distributivity",
+   "role": "outcome task",
+   "example": "(-2/3) + 1/5 = 1/5 + (-2/3); 3/4 + (-1/2) = (-1/2) + 3/4; ... What is true in general?",
+   "separation": {
+    "neighbour": "SK-RN-40",
+    "learner": "A learner states a + b = b + a from examples but cannot show that a - b = b - a fails."
+   },
+   "stopping": "One act of generalising; properties differ only in content.",
+   "requires": [
+    {
+     "ki": "KI-RN-54",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-56",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-57",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-58",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-59",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-39",
+   "outcome": "LO-M801",
+   "statement": "Decides whether a stated property holds for a stated operation on rational numbers.",
+   "action": "decides",
+   "content": "whether a property holds for an operation",
+   "conditions": "operations: addition, subtraction, multiplication, division; properties: closure, commutativity, associativity; response yes or no with a reason",
+   "role": "outcome task",
+   "example": "Is division of rational numbers commutative?",
+   "separation": {
+    "neighbour": "SK-RN-40",
+    "learner": "A learner answers 'no' correctly from memory but cannot give a case that shows it."
+   },
+   "stopping": "One judgement per task.",
+   "requires": [
+    {
+     "ki": "KI-RN-54",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-55",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-56",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-40",
+   "outcome": "LO-M801",
+   "statement": "Gives a counterexample that shows a stated property does not hold for a stated operation on rational numbers.",
+   "action": "gives",
+   "content": "a counterexample",
+   "conditions": "subtraction or division; commutativity, associativity, or closure under division by zero",
+   "role": "outcome task",
+   "example": "Show with one example that subtraction of rational numbers is not associative.",
+   "separation": {
+    "neighbour": "SK-RN-39",
+    "learner": "A learner who is told that subtraction is not associative can show it with 5 - (3 - 1) and (5 - 3) - 1, but answers 'yes' when asked unprompted whether subtraction is associative."
+   },
+   "stopping": "One act.",
+   "requires": [
+    {
+     "ki": "KI-RN-63",
+     "basis": "mathematical necessity"
+    },
+    {
+     "ki": "KI-RN-55",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-41",
+   "outcome": "LO-M802",
+   "statement": "Finds one rational number between two given rational numbers.",
+   "action": "finds",
+   "content": "one rational number between two",
+   "conditions": "fractions with denominators up to 12, possibly negative, including neighbours such as 1/3 and 1/2",
+   "role": "outcome task",
+   "example": "Find a rational number between -1/3 and -1/4.",
+   "separation": {
+    "neighbour": "SK-RN-42",
+    "learner": "A learner finds the mean of 1/3 and 1/2 but cannot list five numbers between them."
+   },
+   "stopping": "One act.",
+   "requires": [
+    {
+     "ki": "KI-RN-61",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-60",
+     "basis": "mathematical necessity",
+     "helpful": true
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  },
+  {
+   "id": "SK-RN-42",
+   "outcome": "LO-M802",
+   "statement": "Finds a stated number of rational numbers between two given rational numbers.",
+   "action": "finds",
+   "content": "several rational numbers between two",
+   "conditions": "up to ten numbers; fractions with denominators up to 12, possibly negative",
+   "role": "outcome task",
+   "example": "Write five rational numbers between 1/3 and 1/2.",
+   "separation": {
+    "neighbour": "SK-RN-41",
+    "learner": "A learner finds the mean of 1/3 and 1/2 but cannot list five numbers between them, because they do not rewrite both with a larger common denominator."
+   },
+   "stopping": "One procedure (KI-RN-62).",
+   "requires": [
+    {
+     "ki": "KI-RN-62",
+     "basis": "instructional route"
+    },
+    {
+     "ki": "KI-RN-13",
+     "basis": "mathematical necessity"
+    }
+   ],
+   "part_of": [],
+   "review": "pending"
+  }
+ ],
+ "knowledge_items": [
+  {
+   "id": "KI-RN-01",
+   "statement": "An integer is a whole number or the negative of a whole number.",
+   "kind": "Concept",
+   "rationale": "without",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-04",
+   "statement": "Of two numbers on a number line, the one further to the right is greater.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-06",
+   "statement": "The symbols <, > and = state that the first number is less than, greater than, or equal to the second.",
+   "kind": "Fact or term",
+   "rationale": "without",
+   "first_grade": 1,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-07",
+   "statement": "A fraction a/b is a of the b equal parts into which a whole is divided.",
+   "kind": "Concept",
+   "rationale": "with",
+   "first_grade": 3,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-08",
+   "statement": "A fraction is a number and has exactly one position on the number line.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-11",
+   "statement": "A mixed number is the sum of a whole number and a proper fraction.",
+   "kind": "Concept",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-12",
+   "statement": "Equivalent fractions represent the same number.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-13",
+   "statement": "Multiplying or dividing the numerator and denominator of a fraction by the same non-zero number gives an equivalent fraction.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-15",
+   "statement": "Of two fractions with the same positive denominator, the one with the greater numerator is greater.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-16",
+   "statement": "To compare fractions with unlike denominators, rewrite them as equivalent fractions with a common denominator and compare the numerators.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-17",
+   "statement": "To add or subtract like fractions, add or subtract the numerators and keep the denominator.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-18",
+   "statement": "To add or subtract fractions with unlike denominators, rewrite them with a common denominator, then add or subtract the numerators.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-19",
+   "statement": "A common denominator of two fractions is a common multiple of their denominators.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-20",
+   "statement": "In a decimal, each place has one-tenth the value of the place to its left.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-21",
+   "statement": "A decimal with n digits after the decimal point is a fraction with denominator 10 to the power n, written in place-value notation.",
+   "kind": "Concept",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-22",
+   "statement": "To compare two decimals, write them with the same number of decimal places and compare digits place by place from the left.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-23",
+   "statement": "Writing zeros at the right end of the decimal part does not change a decimal's value.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-24",
+   "statement": "To add or subtract decimals, line up digits of the same place value, including the decimal points.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-25",
+   "statement": "The product of two integers with the same sign is positive, and the product of two integers with different signs is negative.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-26",
+   "statement": "The product of any number and zero is zero.",
+   "kind": "Principle",
+   "rationale": "without",
+   "first_grade": 3,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-27",
+   "statement": "Dividing by a non-zero number undoes multiplying by that number.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 3,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-28",
+   "statement": "The quotient of two integers with the same sign is positive, and the quotient of two integers with different signs is negative.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-29",
+   "statement": "Division by zero is not defined.",
+   "kind": "Fact or term",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-30",
+   "statement": "Single-digit multiplication facts",
+   "kind": "Fact or term",
+   "rationale": "without",
+   "first_grade": 3,
+   "tests": {
+    "sentence": "fail",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": "Sentence test fails: this is a set of facts, not a complete statement. Each single fact (7 × 8 = 56) passes, but writing one item per fact gives 81 items."
+  },
+  {
+   "id": "KI-RN-31",
+   "statement": "The product of two fractions has the product of the numerators as its numerator and the product of the denominators as its denominator.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-32",
+   "statement": "A fraction of a quantity is that fraction multiplied by the quantity.",
+   "kind": "Concept",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-33",
+   "statement": "Dividing by a non-zero number gives the same result as multiplying by its reciprocal.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-34",
+   "statement": "The reciprocal of a non-zero fraction a/b is b/a, and a number multiplied by its reciprocal is 1.",
+   "kind": "Concept",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-35",
+   "statement": "Multiplying a positive number by a fraction between 0 and 1 gives a product less than that number.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-36",
+   "statement": "Dividing a positive number by a fraction between 0 and 1 gives a quotient greater than that number.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-37",
+   "statement": "To multiply two decimals, multiply them as whole numbers and give the product as many decimal places as the two factors have together.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-38",
+   "statement": "Multiplying a decimal by 10, 100 or 1000 makes the place value of each digit 10, 100 or 1000 times greater; dividing makes it that many times smaller.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-39",
+   "statement": "To divide by a decimal, multiply the dividend and the divisor by the same power of ten so that the divisor is a whole number, then divide.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-40",
+   "statement": "To divide a decimal by a whole number, divide as for whole numbers and place the decimal point of the quotient in line with the decimal point of the dividend.",
+   "kind": "Procedure",
+   "rationale": "without",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-41",
+   "statement": "A rational number can be written as p/q where p and q are integers and q is not zero.",
+   "kind": "Concept",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-42",
+   "statement": "For integers p and q with q not zero, p/(-q) = (-p)/q = -(p/q), and (-p)/(-q) = p/q.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-44",
+   "statement": "A negative number represents a quantity in the opposite direction or sense to a positive one, measured from a stated zero.",
+   "kind": "Concept",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-45",
+   "statement": "Adding a negative number gives the same result as subtracting the matching positive number.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-46",
+   "statement": "Subtracting a number gives the same result as adding its additive inverse.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-48",
+   "statement": "A whole number n is equal to the fraction n/1.",
+   "kind": "Fact or term",
+   "rationale": "without",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-50",
+   "statement": "Dividing a whole number a by a non-zero whole number b gives a quotient q and a remainder r with a = bq + r and r less than b.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 4,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-51",
+   "statement": "To write an improper fraction as a mixed number, divide the numerator by the denominator; the quotient is the whole number part and the remainder over the denominator is the fraction part.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-52",
+   "statement": "To write a mixed number as an improper fraction, multiply the whole number by the denominator, add the numerator, and write the result over the denominator.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-53",
+   "statement": "A situation that combines two quantities is represented by addition, and a situation that takes one quantity from another or finds a difference is represented by subtraction.",
+   "kind": "Concept",
+   "rationale": "with",
+   "first_grade": 1,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-54",
+   "statement": "Addition and multiplication of rational numbers are commutative and associative.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 8,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-55",
+   "statement": "Subtraction and division of rational numbers are neither commutative nor associative.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 8,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-56",
+   "statement": "The sum, difference and product of two rational numbers is a rational number, and so is the quotient when the divisor is not zero.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 8,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-57",
+   "statement": "For rational numbers a, b and c, a(b + c) = ab + ac.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 8,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-58",
+   "statement": "For every rational number a, a + 0 = a and a × 1 = a.",
+   "kind": "Principle",
+   "rationale": "without",
+   "first_grade": 8,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-59",
+   "statement": "Every rational number a has an additive inverse -a, and a + (-a) = 0.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 8,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-60",
+   "statement": "Between any two different rational numbers there is another rational number.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 8,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-61",
+   "statement": "The mean of two different rational numbers lies between them.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 8,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-62",
+   "statement": "To find n rational numbers between two rational numbers, rewrite both with a common denominator large enough that at least n integers lie strictly between the two numerators.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 8,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-63",
+   "statement": "A statement about all rational numbers is shown false by one case in which it fails.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 8,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-64",
+   "statement": "For positive numbers, a ÷ b is the number of b's that together make a.",
+   "kind": "Concept",
+   "rationale": "with",
+   "first_grade": 3,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-65",
+   "statement": "The sum of two integers with different signs has the sign of the one further from zero, and its distance from zero is the difference of their distances from zero.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-66",
+   "statement": "One rupee is 100 paise.",
+   "kind": "Fact or term",
+   "rationale": "without",
+   "first_grade": 3,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-67",
+   "statement": "One metre is 100 centimetres.",
+   "kind": "Fact or term",
+   "rationale": "without",
+   "first_grade": 3,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-68",
+   "statement": "One kilometre is 1000 metres.",
+   "kind": "Fact or term",
+   "rationale": "without",
+   "first_grade": 4,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-69",
+   "statement": "One kilogram is 1000 grams.",
+   "kind": "Fact or term",
+   "rationale": "without",
+   "first_grade": 4,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-70",
+   "statement": "An amount in a smaller unit is written as a decimal of the larger unit by dividing it by the number of smaller units in one larger unit.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-71",
+   "statement": "On a scale where each unit is divided into ten equal parts, each part is 0.1 of the unit.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-72",
+   "statement": "To add or subtract mixed numbers, add or subtract the whole-number parts and the fraction parts, renaming one whole as a fraction when the fraction being subtracted is larger.",
+   "kind": "Procedure",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-73",
+   "statement": "Multiplying c/d by a/b gives a/b of c/d.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-74",
+   "statement": "The product or quotient of two rational numbers with the same sign is positive, and with different signs is negative.",
+   "kind": "Principle",
+   "rationale": "with",
+   "first_grade": 7,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-75",
+   "statement": "Every integer a has an opposite -a at the same distance from zero, and a + (-a) = 0.",
+   "kind": "Concept",
+   "rationale": "with",
+   "first_grade": 6,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  },
+  {
+   "id": "KI-RN-76",
+   "statement": "A situation of equal groups or scaling is represented by multiplication, and a situation of sharing or measuring is represented by division.",
+   "kind": "Concept",
+   "rationale": "with",
+   "first_grade": 3,
+   "tests": {
+    "sentence": "pass",
+    "subject": "pass",
+    "truth": "pass"
+   },
+   "note": ""
+  }
+ ],
+ "ki_requires": [
+  {
+   "from": "KI-RN-08",
+   "to": "KI-RN-07",
+   "basis": "instructional route"
+  },
+  {
+   "from": "KI-RN-16",
+   "to": "KI-RN-13",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-16",
+   "to": "KI-RN-15",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-16",
+   "to": "KI-RN-19",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-18",
+   "to": "KI-RN-17",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-18",
+   "to": "KI-RN-13",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-18",
+   "to": "KI-RN-19",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-12",
+   "to": "KI-RN-08",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-21",
+   "to": "KI-RN-20",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-22",
+   "to": "KI-RN-20",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-22",
+   "to": "KI-RN-23",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-24",
+   "to": "KI-RN-20",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-28",
+   "to": "KI-RN-25",
+   "basis": "instructional route"
+  },
+  {
+   "from": "KI-RN-28",
+   "to": "KI-RN-27",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-33",
+   "to": "KI-RN-34",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-33",
+   "to": "KI-RN-27",
+   "basis": "instructional route"
+  },
+  {
+   "from": "KI-RN-35",
+   "to": "KI-RN-31",
+   "basis": "instructional route",
+   "helpful": true
+  },
+  {
+   "from": "KI-RN-36",
+   "to": "KI-RN-33",
+   "basis": "instructional route",
+   "helpful": true
+  },
+  {
+   "from": "KI-RN-37",
+   "to": "KI-RN-21",
+   "basis": "instructional route"
+  },
+  {
+   "from": "KI-RN-39",
+   "to": "KI-RN-13",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-39",
+   "to": "KI-RN-38",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-41",
+   "to": "KI-RN-01",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-42",
+   "to": "KI-RN-28",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-45",
+   "to": "KI-RN-44",
+   "basis": "instructional route",
+   "helpful": true
+  },
+  {
+   "from": "KI-RN-59",
+   "to": "KI-RN-58",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-51",
+   "to": "KI-RN-50",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-51",
+   "to": "KI-RN-11",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-52",
+   "to": "KI-RN-11",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-60",
+   "to": "KI-RN-61",
+   "basis": "mathematical necessity",
+   "helpful": true
+  },
+  {
+   "from": "KI-RN-62",
+   "to": "KI-RN-13",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-46",
+   "to": "KI-RN-75",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-65",
+   "to": "KI-RN-04",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-74",
+   "to": "KI-RN-25",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-73",
+   "to": "KI-RN-32",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-70",
+   "to": "KI-RN-21",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-71",
+   "to": "KI-RN-20",
+   "basis": "mathematical necessity"
+  },
+  {
+   "from": "KI-RN-72",
+   "to": "KI-RN-17",
+   "basis": "mathematical necessity"
+  }
+ ],
+ "links": [
+  {
+   "from": "SK-RN-01",
+   "to": "SK-RN-34",
+   "type": "extends",
+   "reason": "From adding integers to adding rational numbers."
+  },
+  {
+   "from": "SK-RN-03",
+   "to": "SK-RN-32",
+   "type": "extends",
+   "reason": "From integers to signed fractions and decimals for directed quantities."
+  },
+  {
+   "from": "SK-RN-04",
+   "to": "SK-RN-37",
+   "type": "extends",
+   "reason": "From integer problems to rational-number problems with one or two steps."
+  },
+  {
+   "from": "SK-RN-08",
+   "to": "SK-RN-33",
+   "type": "extends",
+   "reason": "From comparing positive fractions to comparing rational numbers."
+  },
+  {
+   "from": "SK-RN-14",
+   "to": "SK-RN-34",
+   "type": "extends",
+   "reason": "From positive fractions to signed fractions."
+  },
+  {
+   "from": "SK-RN-19",
+   "to": "SK-RN-35",
+   "type": "extends",
+   "reason": "From integers to rational numbers."
+  },
+  {
+   "from": "SK-RN-20",
+   "to": "SK-RN-36",
+   "type": "extends",
+   "reason": "From integers to rational numbers."
+  },
+  {
+   "from": "SK-RN-21",
+   "to": "SK-RN-25",
+   "type": "is format of",
+   "reason": "Both treat the same product: one states its meaning, one computes it."
+  },
+  {
+   "from": "SK-RN-07",
+   "to": "SK-RN-06",
+   "type": "is format of",
+   "reason": "A decimal fraction and a two-unit amount express the same value."
+  },
+  {
+   "from": "KI-RN-25",
+   "to": "KI-RN-45",
+   "type": "contrasts with",
+   "reason": "(-3) × (-4) is positive while (-3) + (-4) is negative; the two sign rules are confused."
+  },
+  {
+   "from": "KI-RN-35",
+   "to": "KI-RN-36",
+   "type": "contrasts with",
+   "reason": "Multiplying by a fraction less than 1 makes a positive number smaller; dividing by it makes the number larger."
+  },
+  {
+   "from": "SK-RN-21",
+   "to": "SK-RN-23",
+   "type": "contrasts with",
+   "reason": "'Of' and 'how many make' are the two interpretations the outcome pairs."
+  }
+ ],
+ "routes": [
+  {
+   "id": "route-rn-v2",
+   "domain": "RN",
+   "source": "V2 §4.2",
+   "steps": [
+    {
+     "label": "Locates integers",
+     "skill": null
+    },
+    {
+     "label": "Interprets fractions as numbers",
+     "skill": null
+    },
+    {
+     "label": "Compares rational numbers",
+     "skill": "SK-RN-33"
+    },
+    {
+     "label": "Identifies equivalent forms",
+     "skill": "SK-RN-12"
+    },
+    {
+     "label": "Performs operations",
+     "skill": "SK-RN-34"
+    },
+    {
+     "label": "Solves contextual problems",
+     "skill": "SK-RN-37"
+    }
+   ]
+  }
+ ],
+ "findings": {
+  "RN": "- 42 skills replace the 59 of the first build. Removed because no NCERT (2017) outcome asks for them: identifying integers, marking and reading integers and fractions on a number line, shading a figure, classifying proper and improper fractions, picking out like fractions, comparing and ordering integers, writing standard form, reducing to lowest terms, writing inverses, using distributivity, multiplying three or more integers.\n- V2 §4.2's route starts with \"locates integers\" and \"interprets fractions as numbers\". No Grade 6–8 NCERT outcome asks for either, so those two steps have no skill. V2's own worked-example skill, \"places a given rational number on a number line\", has no outcome either.\n- LO-G6-05 now has skills that work in the situations it states: writing two-unit amounts of money, length and mass as decimals, and reading a scale in tenths.\n- Whole-number multiplication and division are needed by SK-RN-19, 20, 29 and 30 but sit before Grade 6. The only knowledge item that stands for them, KI-RN-30, fails the sentence test.\n"
+ },
+ "decisions": {
+  "2": "NCERT (2017) outcomes from SLOF; everything below them authored by ConveGenius.",
+  "9": "Kind kept; it sets the gate.",
+  "12": "Seven link types.",
+  "13": "Open: every is part of records always or sometimes.",
+  "14": "Open: every is part of is a reported step case.",
+  "15": "Facts, terms, concepts required before teaching; procedures, principles before attainment; every knowledge item needs an entry check.",
+  "17": "Open: routes list skills only.",
+  "32": "Mathematical domain field."
+ }
+}

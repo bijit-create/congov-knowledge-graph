@@ -1,0 +1,11 @@
+{
+  "name": "congov",
+  "owner": { "name": "ConveGenius Content Governance" },
+  "plugins": [
+    {
+      "name": "congov-knowledge-graph",
+      "description": "Builds and checks curriculum knowledge graphs under the ConveGenius curriculum framework.",
+      "source": "./"
+    }
+  ]
+}
